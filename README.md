@@ -1,33 +1,30 @@
 # TrendScope — Market Data Lab
 
-A historical-price exploration lab with local CSV import, linear trend visualization, and chronological holdout evaluation.
+TrendScope fits a straight-line trend to historical closing prices. Explore the fictional sample or import a local CSV, then see how the fitted line performs on later dates.
 
 **By Solanki Om Narendra · [SOLANKYYY](https://github.com/SOLANKYYY)**
 
-[Original repository](https://github.com/SOLANKYYY/Stock-Analysis-Code) · [Dataset notes](DATASET.md) · [Deployment](DEPLOYMENT.md) · [Repository settings](REPOSITORY-DETAILS.md)
+**[Open TrendScope and explore the historical trend](https://trendscope-market-lab.vercel.app/)** · [Dataset notes](DATASET.md) · [Validation](VALIDATION.md) · [Source history](research/SOURCE.md)
 
-## Explore the website
+## Try the experiment
 
-Open `OPEN-TrendScope.html` for the self-contained main page, or serve the complete website:
+1. Explore the fictional series or import a CSV with a date and closing-price column.
+2. Inspect the fitted trend and the observations it was trained on.
+3. Compare the line with the later observations reserved for evaluation.
 
-```powershell
+## Run locally
+
+Open `OPEN-TrendScope.html` for a self-contained version. To browse the full site, run the following command from the repository root and open [the local website](http://localhost:8000/docs/).
+
+```sh
 python -m http.server 8000
 ```
-
-Visit http://localhost:8000/docs/ . The exported model is bundled; Python training is not needed to view the site. No npm installation, API key, database or backend is required.
-
-## What you can do
-
-- The sample is fictional. CSV columns: date or timestamp, plus close or adjusted_close. No live market feed.
-- Inspect dataset facts, evidence and limitations.
-- Follow the method from input to output.
-- Read the source snapshots and reproduce supported experiments.
 
 ## Evidence and evaluation
 
 No dataset benchmark is claimed. The default series is fictional. Imported CSV metrics are computed locally in the browser with a chronological split.
 
-New evaluations use scikit-learn 1.8.0. Full metrics and model conditions, where applicable, are recorded in `research/evaluation.json`. New runs are distinct from historical notebook outputs.
+The [browser tests](tests/test.cjs) check the calculation using known inputs and expected outputs.
 
 ## Tools and architecture
 
@@ -53,14 +50,14 @@ After editing HTML, CSS, JavaScript or model data, regenerate the one-file previ
 | --- | --- |
 | `docs/` | Deployable website |
 | `docs/logic.js` | Pure calculation functions |
-| `docs/data.js` | Exported model/data or empty configuration |
+| `docs/data.js` | Static configuration for the page |
 | `scripts/` | Reproduction and standalone-page builder |
 | `research/original/` | Original code/data snapshots |
 | `research/` | Provenance and evaluation notes |
 | `tests/` | Numeric parity and interaction checks |
 | `OPEN-TrendScope.html` | Self-contained main-page preview |
 
-Original root-level code in your GitHub repository is preserved when this kit is copied over it. The supplied source snapshots are in `research/original/`. Run historical code only with its original dependencies; the showcase requirements cover the new exporters.
+The [original Python experiment](main.py) and the [browser calculation](docs/logic.js) are both available for inspection. The browser fits each series directly from its observations.
 
 ## Interpretation and limitations
 
@@ -76,9 +73,9 @@ It requests Alpha Vantage daily adjusted data, draws candlesticks and fits a lin
 
 Use io.StringIO instead of pd.compat.StringIO, keep API keys outside source code, and handle network/API errors. The adjusted-daily endpoint can require a premium plan; see provider documentation.
 
-## Deploy and present
+## Hosting
 
-Deploy `docs` as a static site. Follow [DEPLOYMENT.md](DEPLOYMENT.md), then place the actual deployed URL in the GitHub About panel. Suggested repository name: `trendscope-market-lab`. The name is a suggestion, not a completed rename.
+The hosted site serves the static files in [docs](docs/). The [deployment guide](DEPLOYMENT.md) explains how to publish your own copy.
 
 ## Attribution and licensing
 
