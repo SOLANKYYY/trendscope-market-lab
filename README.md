@@ -1,4 +1,4 @@
-# TrendScope — Market Data Lab
+# Price Trend Analysis with OLS
 
 TrendScope fits a straight-line trend to historical closing prices. Explore the fictional sample or import a local CSV, then see how the fitted line performs on later dates.
 
