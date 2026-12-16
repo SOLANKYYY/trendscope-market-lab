@@ -1,4 +1,4 @@
-# TrendScope: dataset and evidence
+# OLS Trends: dataset and evidence
 
 No dataset benchmark is claimed. The default series is fictional. Imported CSV metrics are computed locally in the browser with a chronological split.
 
@@ -16,5 +16,5 @@ Use io.StringIO instead of pd.compat.StringIO, keep API keys outside source code
 
 ## Sources
 
-- [Original repository](https://github.com/SOLANKYYY/Stock-Analysis-Code)
+- [Original repository](https://github.com/SOLANKYYY/ols-price-trend-analysis)
 - [Alpha Vantage daily adjusted API](https://www.alphavantage.co/documentation/#dailyadj)

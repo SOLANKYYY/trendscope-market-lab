@@ -1,8 +1,8 @@
 # GitHub repository details
 
-Display name: **TrendScope — Market Data Lab**
+Display name: **Price Trend Analysis with OLS**
 
-Suggested repository name: `trendscope-market-lab`
+Repository name: `ols-price-trend-analysis`
 
 Description (paste in About):
 
@@ -18,11 +18,11 @@ In About, keep Deployments enabled. Show Releases or Packages only if you use th
 
 ## Rename after pushing
 
-In the existing GitHub repository, open Settings → General → Repository name. Enter `trendscope-market-lab` and choose Rename. Then, inside your local Git clone:
+In the existing GitHub repository, open Settings → General → Repository name. Enter `ols-price-trend-analysis` and choose Rename. Then, inside your local Git clone:
 
 ```powershell
-git remote set-url origin https://github.com/SOLANKYYY/trendscope-market-lab.git
-python scripts/update_repo_links.py trendscope-market-lab
+git remote set-url origin https://github.com/SOLANKYYY/ols-price-trend-analysis.git
+python scripts/update_repo_links.py ols-price-trend-analysis
 python scripts/build_standalone.py
 git add .
 git commit -m "Update repository links after rename"

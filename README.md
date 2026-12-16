@@ -1,10 +1,10 @@
 # Price Trend Analysis with OLS
 
-TrendScope fits a straight-line trend to historical closing prices. Explore the fictional sample or import a local CSV, then see how the fitted line performs on later dates.
+The analysis fits a straight-line trend to historical closing prices. Explore the fictional sample or import a local CSV, then see how the fitted line performs on later dates.
 
 **By Solanki Om Narendra · [SOLANKYYY](https://github.com/SOLANKYYY)**
 
-**[Open TrendScope and explore the historical trend](https://trendscope-market-lab.vercel.app/)** · [Dataset notes](DATASET.md) · [Validation](VALIDATION.md) · [Source history](research/SOURCE.md)
+**[Open OLS Trends and explore the historical trend](https://trendscope-market-lab.vercel.app/)** · [Dataset notes](DATASET.md) · [Validation](VALIDATION.md) · [Source history](research/SOURCE.md)
 
 ## Try the experiment
 
@@ -14,7 +14,7 @@ TrendScope fits a straight-line trend to historical closing prices. Explore the 
 
 ## Run locally
 
-Open `OPEN-TrendScope.html` for a self-contained version. To browse the full site, run the following command from the repository root and open [the local website](http://localhost:8000/docs/).
+Open `OPEN-ols-price-trend-analysis.html` for a self-contained version. To browse the full site, run the following command from the repository root and open [the local website](http://localhost:8000/docs/).
 
 ```sh
 python -m http.server 8000
@@ -55,7 +55,7 @@ After editing HTML, CSS, JavaScript or model data, regenerate the one-file previ
 | `research/original/` | Original code/data snapshots |
 | `research/` | Provenance and evaluation notes |
 | `tests/` | Numeric parity and interaction checks |
-| `OPEN-TrendScope.html` | Self-contained main-page preview |
+| `OPEN-ols-price-trend-analysis.html` | Self-contained main-page preview |
 
 The [original Python experiment](main.py) and the [browser calculation](docs/logic.js) are both available for inspection. The browser fits each series directly from its observations.
 
